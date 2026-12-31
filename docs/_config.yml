@@ -1,0 +1,6 @@
+title: SonusTemper for Mac
+description: Local WAV and album mastering on Apple silicon
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter

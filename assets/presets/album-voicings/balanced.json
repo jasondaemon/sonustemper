@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "title": "Balanced",
+    "description": "Gentle low and high lift with light compression for an all-purpose album master."
+  },
+  "chain": {
+    "eq": [
+      {"type": "lowshelf", "freq_hz": 90, "gain_db": 0.6, "q": 0.7},
+      {"type": "highshelf", "freq_hz": 12000, "gain_db": 0.6, "q": 0.7}
+    ],
+    "dynamics": {"density": 0.2, "transient_focus": 0.6, "smoothness": 0.45},
+    "stereo": {"width": 1}
+  }
+}

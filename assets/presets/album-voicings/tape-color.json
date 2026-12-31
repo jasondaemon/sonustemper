@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "title": "Tape Color (Preview)",
+    "description": "Softens bright edges and adds gentle saturation. Use Compare Preset to hear the saturation at matched loudness."
+  },
+  "chain": {
+    "eq": [
+      {"type": "lowshelf", "freq_hz": 100, "gain_db": 0.7, "q": 0.7},
+      {"type": "highshelf", "freq_hz": 10000, "gain_db": -1.1, "q": 0.7}
+    ],
+    "dynamics": {"density": 0.14, "transient_focus": 0.55, "smoothness": 0.62},
+    "saturation": 0.75,
+    "stereo": {"width": 1}
+  }
+}

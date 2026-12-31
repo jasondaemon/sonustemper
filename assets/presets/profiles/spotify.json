@@ -1,0 +1,11 @@
+{
+  "name": "spotify",
+  "lufs": -14.0,
+  "tpp": -1.0,
+  "category": "Online Streaming",
+  "order": 50,
+  "meta": {
+    "title": "SPOTIFY",
+    "kind": "profile"
+  }
+}
