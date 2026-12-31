@@ -2,7 +2,13 @@
 
 SonusTemper is an Apple silicon audio mastering app. Open a WAV or an album, compare the original and review renders, adjust tone and cleanup, then export audio and tags. SwiftUI and AppKit provide the interface. A bundled Python process renders audio locally.
 
-**Preview** · macOS 13 or newer · Apple silicon · [User guide](docs/index.md)
+[**Download SonusTemper for Mac (.dmg)**](https://github.com/jasondaemon/sonustemper/releases/download/mac-preview-1/SonusTemper-Mac-arm64.dmg) · [Release notes and ZIP](https://github.com/jasondaemon/sonustemper/releases/tag/mac-preview-1) · [User guide](docs/index.md)
+
+**Apple silicon · macOS 13 or later · Preview**
+
+Install FFmpeg with `brew install ffmpeg`, then open the disk image and drag **SonusTemper** to **Applications**. The app expects `ffmpeg` and `ffprobe` in `/opt/homebrew/bin`.
+
+This preview is ad hoc signed and has not been notarized by Apple. If macOS blocks the download, [build locally](https://github.com/jasondaemon/sonustemper#build).
 
 ![SonusTemper’s Cleanup tab with the song waveform, channel meters, playback controls and frequency spectrogram](docs/images/cleanup.jpg)
 
