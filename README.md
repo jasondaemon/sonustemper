@@ -4,6 +4,15 @@ SonusTemper is an Apple silicon audio mastering app. Open a WAV or an album, com
 
 **Preview** · macOS 13 or newer · Apple silicon · [User guide](docs/index.md)
 
+![SonusTemper’s Cleanup tab with the song waveform, channel meters, playback controls and frequency spectrogram](docs/images/cleanup.jpg)
+
+Switch between **Original** and **Post Cleanup** to hear what changed. For a problem confined to one passage, [select a time and frequency range](docs/noise-removal.md) in **Manual**.
+
+| [Shape the tone](docs/eq.md) | [Check loudness](docs/mastering.md) |
+| --- | --- |
+| ![Four EQ bands on the Punch preset curve](docs/images/tone.jpg) | ![Source and mastered waveforms overlaid in the Loudness panel](docs/images/loudness.jpg) |
+| Adjust the EQ for one song or the full album. | Compare levels and choose how to balance tracks. |
+
 Use a copy of your library while evaluating the preview. Check the destination before applying folder changes, updating tags or sending an album to Apple Music.
 
 ## Build
