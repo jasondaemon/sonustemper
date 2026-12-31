@@ -27,10 +27,7 @@ The preview uses local ad hoc signing. It has no Developer ID signature or Apple
 ## Verify the packaged engine
 
 ```sh
-engine=dist/SonusTemper.app/Contents/Resources/sonustemper-engine/sonustemper-engine
-for test in wav_slice library studio_parity delivery_parity; do
-  build/native-wav-slice/.venv/bin/python "scripts/check_native_${test}.py" --engine "$engine" || exit 1
-done
+DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer ./macos/check-native.sh
 ```
 
 The checks create temporary test material. They cover rendering and delivery operations. Listening tests and interactive UI review remain separate.
